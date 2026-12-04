@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/RIYAYADAV08/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/RIYAYADAV08/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/RIYAYADAV08/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RIYAYADAV08/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/RIYAYADAV08/LeetCode/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RIYAYADAV08/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RIYAYADAV08/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RIYAYADAV08/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bubble Sort
 |  |
 | ------- |
