@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/RIYAYADAV08/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/RIYAYADAV08/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0190-reverse-bits](https://github.com/RIYAYADAV08/LeetCode/tree/master/0190-reverse-bits) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RIYAYADAV08/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RIYAYADAV08/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
@@ -503,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/RIYAYADAV08/LeetCode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/RIYAYADAV08/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/RIYAYADAV08/LeetCode/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/RIYAYADAV08/LeetCode/tree/master/0190-reverse-bits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RIYAYADAV08/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
 |  |
