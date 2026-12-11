@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/RIYAYADAV08/LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/RIYAYADAV08/LeetCode/tree/master/0190-reverse-bits) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/RIYAYADAV08/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RIYAYADAV08/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RIYAYADAV08/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
