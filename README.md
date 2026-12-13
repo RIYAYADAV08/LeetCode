@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/RIYAYADAV08/LeetCode/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/RIYAYADAV08/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0200-number-of-islands](https://github.com/RIYAYADAV08/LeetCode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RIYAYADAV08/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/RIYAYADAV08/LeetCode/tree/master/1254-number-of-closed-islands) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/RIYAYADAV08/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/RIYAYADAV08/LeetCode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RIYAYADAV08/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RIYAYADAV08/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -617,10 +619,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RIYAYADAV08/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RIYAYADAV08/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Topological Sort
 |  |
@@ -654,4 +658,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/RIYAYADAV08/LeetCode/tree/master/0202-happy-number) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
