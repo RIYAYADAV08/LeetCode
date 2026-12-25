@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/RIYAYADAV08/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0187-repeated-dna-sequences](https://github.com/RIYAYADAV08/LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/RIYAYADAV08/LeetCode/tree/master/0205-isomorphic-strings) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RIYAYADAV08/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1096-brace-expansion-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RIYAYADAV08/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RIYAYADAV08/LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -438,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/RIYAYADAV08/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/RIYAYADAV08/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RIYAYADAV08/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RIYAYADAV08/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RIYAYADAV08/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RIYAYADAV08/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/RIYAYADAV08/LeetCode/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/RIYAYADAV08/LeetCode/tree/master/0173-binary-search-tree-iterator) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RIYAYADAV08/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RIYAYADAV08/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Bucket Sort
 |  |
@@ -697,4 +700,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RIYAYADAV08/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Trie
+|  |
+| ------- |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RIYAYADAV08/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 <!---LeetCode Topics End-->
