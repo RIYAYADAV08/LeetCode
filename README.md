@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/RIYAYADAV08/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/RIYAYADAV08/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0212-word-search-ii) |
+| [0213-house-robber-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0213-house-robber-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RIYAYADAV08/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/RIYAYADAV08/LeetCode/tree/master/1254-number-of-closed-islands) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/RIYAYADAV08/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/RIYAYADAV08/LeetCode/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/RIYAYADAV08/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0213-house-robber-ii](https://github.com/RIYAYADAV08/LeetCode/tree/master/0213-house-robber-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RIYAYADAV08/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RIYAYADAV08/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RIYAYADAV08/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
